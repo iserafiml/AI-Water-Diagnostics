@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# macOS
+.DS_Store
+~$*
+
+# Runtime data (generated, not source)
+output/
+db/
+data_sources/
+
+# App config (contains API key)
+config/api_config.json
+
+# Claude internal
+.claude/
